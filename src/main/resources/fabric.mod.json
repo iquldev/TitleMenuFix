@@ -1,0 +1,39 @@
+{
+    "schemaVersion": 1,
+    "id": "titlemenufix",
+    "version": "${version}",
+    "name": "Title Menu Fix",
+    "description": "Replaces the icon button row on the title screen with classic text buttons and provides configurable visibility toggles.",
+    "authors": ["iquldev"],
+    "contact": {
+        "homepage": "https://github.com/iquldev",
+        "sources": "https://github.com/iquldev/title-menu-fix"
+    },
+    "license": "MIT",
+    "icon": "assets/titlemenufix/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            { "adapter": "kotlin", "value": "com.iquldev.titlemenufix.client.TitleMenuFixClient" }
+        ],
+        "modmenu": [
+            { "adapter": "kotlin", "value": "com.iquldev.titlemenufix.client.integration.ModMenuIntegration" }
+        ]
+    },
+    "mixins": [
+        {
+            "config": "titlemenufix.client.mixins.json",
+            "environment": "client"
+        }
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.3",
+        "minecraft": "~26.2",
+        "java": ">=25",
+        "fabric-api": "*",
+        "fabric-language-kotlin": ">=1.13.12+kotlin.2.4.0"
+    },
+    "suggests": {
+        "modmenu": "*"
+    }
+}

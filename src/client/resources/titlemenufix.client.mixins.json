@@ -1,0 +1,14 @@
+{
+    "required": true,
+    "package": "com.iquldev.titlemenufix.client.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "client": [
+        "TitleScreenMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "overwrites": {
+        "requireAnnotations": true
+    }
+}
