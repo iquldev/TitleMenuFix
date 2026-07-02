@@ -3,7 +3,7 @@
     "id": "titlemenufix",
     "version": "${version}",
     "name": "Title Menu Fix",
-    "description": "Replaces the icon button row on the title screen with classic text buttons and provides configurable visibility toggles.",
+    "description": "A modern replacement for Minecraft's title screen icon row. Replaces sprite buttons with animated, expand-on-hover alternatives. Features Realms management, per-button visibility, and full ModMenu + YACL configuration.",
     "authors": ["iquldev"],
     "contact": {
         "homepage": "https://github.com/iquldev",
