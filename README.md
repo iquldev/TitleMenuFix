@@ -4,7 +4,7 @@ A client-side Fabric mod for **Minecraft 26.2** that reimagines the title screen
 
 ## Features
 
-- **Animated Icon Buttons** – Hover over a 20×20 icon to watch it glide open, revealing the button label with a smooth opacity fade. Non-hovered buttons dim gracefully, keeping focus on your target.
+- **Animated Icon Buttons** – Hover over an icon to watch it glide open, revealing the button label with a smooth opacity fade. Non-hovered buttons dim gracefully, keeping focus on your target.
 - **Realms Management** – Group Realms on the same row as Multiplayer, or hide it entirely. Options and Quit shift automatically to fill the gap.
 - **Per-Button Visibility** – Independently hide Friends, Language, or Accessibility buttons through the config screen.
 - **ModMenu & YACL Integration** – Full graphical configuration with categorized options (Icon Buttons, Realms). No manual JSON editing required.
